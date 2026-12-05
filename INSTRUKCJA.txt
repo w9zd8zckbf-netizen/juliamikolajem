@@ -1,0 +1,12 @@
+JULIA MIKOLAJEM - PROSTE WGRANIE
+
+1. Rozpakuj ZIP na Macu.
+2. Otworz folder Julia_GOTOWE_DO_GITHUB w Finderze.
+3. Nacisnij Cmd+Shift+. zeby pokazac ukryty katalog .github.
+4. Zaznacz WSZYSTKO w folderze (Cmd+A).
+5. Wejdz w GitHub > repozytorium julia > Code (glowny katalog) > Add file > Upload files.
+6. Przeciagnij zaznaczone pliki i foldery do okna GitHuba. Nie wrzucaj samego ZIP.
+7. Kliknij Commit changes. Nowy workflow automatycznie sprobuje zbudowac APK.
+8. GitHub > Actions > Julia mikolajem - automatyczne APK > najnowszy przebieg > Artifacts > Julia-mikolajem-APK.
+
+Folder aaaa moze pozostac w repozytorium; nie przeszkadza, jesli nowy folder app jest na poziomie glownym.
