@@ -1,1 +1,9 @@
 
+
+name: Zbuduj APK - Julia mikolajem
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
